@@ -37,7 +37,8 @@ ONLINE-BANKING/
 ├── backend/
 │   │
 │   ├── config/
-│   │   └── db.js
+│   │   ├── db.js
+│   │   └── multer.js       
 │   │
 │   ├── models/
 │   │   ├── User.js
@@ -49,7 +50,8 @@ ONLINE-BANKING/
 │   │   ├── adminRoutes.js
 │   │   ├── transactionRoutes.js
 │   │   ├── loanRoutes.js
-│   │   └── chat.js
+│   │   ├── chat.js
+│   │   └── userRoutes.js    
 │   │
 │   ├── middleware/
 │   │   ├── authMiddleware.js
@@ -58,7 +60,10 @@ ONLINE-BANKING/
 │   ├── controllers/
 │   │   ├── authController.js
 │   │   ├── transactionController.js
-│   │   └── loanController.js
+│   │   ├── loanController.js
+│   │   └── userController.js   
+│   │
+│   ├── uploads/              
 │   │
 │   └── server.js
 │
@@ -103,7 +108,7 @@ ONLINE-BANKING/
 │   │   └── main.jsx
 │
 ├── README.md
-└──.gitignore
+└── .gitignore
 
 ```
 
