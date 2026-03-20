@@ -29,6 +29,83 @@ Admin
 
 - Approve / Reject Loans
 
+Folder Structure:
+
+```
+ONLINE-BANKING/
+│
+├── backend/
+│   │
+│   ├── config/
+│   │   └── db.js
+│   │
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Transaction.js
+│   │   └── Loan.js
+│   │
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── adminRoutes.js
+│   │   ├── transactionRoutes.js
+│   │   ├── loanRoutes.js
+│   │   └── chat.js
+│   │
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   └── roleMiddleware.js
+│   │
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── transactionController.js
+│   │   └── loanController.js
+│   │
+│   └── server.js
+│
+├── frontend/
+│   │
+│   ├── public/
+│   │   ├── images/
+│   │   └── music/
+│   │
+│   ├── src/
+│   │   │
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Chatbot.jsx
+│   │   │   ├── MusicPlayer.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   └── ProtectedRoute.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── AdminDashboard.jsx
+│   │   │   ├── AdminLoans.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── Transactions.jsx
+│   │   │   ├── Deposit.jsx
+│   │   │   ├── Withdraw.jsx
+│   │   │   ├── Balance.jsx
+│   │   │   ├── Loan.jsx
+│   │   │   ├── LoanForm.jsx
+│   │   │   ├── Profile.jsx
+│   │   │   ├── Login.jsx
+│   │   │   └── Register.jsx
+│   │   │
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   │
+│   │   ├── styles/
+│   │   │   ├── dashboard.css
+│   │   │   ├── chatbot.css
+│   │   │   └── AdminDashboard.css
+│   │   │
+│   │   ├── App.jsx
+│   │   └── main.jsx
+│
+├── README.md
+
+
+```
 
 
 Tech Stack
