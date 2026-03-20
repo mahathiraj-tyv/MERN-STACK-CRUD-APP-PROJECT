@@ -103,7 +103,7 @@ ONLINE-BANKING/
 │   │   └── main.jsx
 │
 ├── README.md
-
+└──.gitignore
 
 ```
 
@@ -154,11 +154,13 @@ Future Improvements
 
 - Advanced AI chatbot
 
-- <img width="1905" height="575" alt="loan approval" src="https://github.com/user-attachments/assets/0a87df43-4853-4c78-993b-e8b354cacaa0" />
+- Mobile responsiveness
+
+<img width="1905" height="575" alt="loan approval" src="https://github.com/user-attachments/assets/0a87df43-4853-4c78-993b-e8b354cacaa0" />
 <img width="1845" height="902" alt="admin dashboard" src="https://github.com/user-attachments/assets/7618d945-5ec4-4d12-a1ad-1b656a2d9003" />
 <img width="1907" height="840" alt="CUSTOMER LOAN" src="https://github.com/user-attachments/assets/11057d54-67d9-4f20-ab79-752ac230ae8f" />
 <img width="1878" height="877" alt="CUSTOMER DASHBOARD" src="https://github.com/user-attachments/assets/32890b1f-71d8-418b-995b-827986f3d3d0" />
 <img width="1742" height="595" alt="Register" src="https://github.com/user-attachments/assets/a832ef00-6c88-47f1-bbb9-00e135b8224e" />
 <img width="1897" height="888" alt="LOGIN" src="https://github.com/user-attachments/assets/605e7e66-156c-41e2-be88-71062d212d4d" />
-Mobile responsiveness
+
 
