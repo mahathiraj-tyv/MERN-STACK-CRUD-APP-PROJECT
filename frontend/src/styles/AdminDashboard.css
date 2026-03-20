@@ -1,0 +1,147 @@
+/* ===========================
+   Admin Dashboard Styling
+=========================== */
+
+/* HERO BANNER */
+  .admin-dashboard .hero-banner {
+  width: 100%;
+  height: 200px;
+  background-image: url("/images/admin.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  position: relative;
+}
+
+.admin-dashboard .hero-overlay {
+  background: rgba(0,0,0,0.5);
+  color: white;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.admin-dashboard .hero-overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.admin-dashboard .hero-overlay p {
+  font-size: 1.2rem;
+}
+
+/* METRICS CARDS */
+.admin-dashboard .metric-card {
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.admin-dashboard .metric-card:hover {
+  transform: translateY(-5px);
+}
+
+/* TABS */
+.admin-dashboard .admin-tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.admin-dashboard .admin-tabs button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.admin-dashboard .admin-tabs button:hover {
+  background: #dbeafe;
+}
+
+.admin-dashboard .admin-tabs .active-tab {
+  background: #3b82f6;
+  color: white;
+}
+
+/* TABLES */
+.admin-dashboard table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 40px;
+}
+
+.admin-dashboard table th,
+.admin-dashboard table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.admin-dashboard table th {
+  background: #1e40af;
+  color: white;
+  border-radius: 8px;
+}
+
+.admin-dashboard table tr:hover {
+  background: #f3f4f6;
+}
+
+/* BUTTONS INSIDE TABLE */
+.admin-dashboard .btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.admin-dashboard .btn-success {
+  background: #16a34a;
+  color: white;
+}
+
+.admin-dashboard .btn-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.admin-dashboard .btn-success:hover {
+  background: #15803d;
+}
+
+.admin-dashboard .btn-danger:hover {
+  background: #b91c1c;
+}
+
+/* ACCOUNT CARD */
+.admin-dashboard .account-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #0f172a;
+  color: white;
+  width: 100%;
+  bottom: 0;
+}
